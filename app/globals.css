@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+/* Hide print title on screen */
+.print-title {
+  display: none;
+}
+
+/* Print styles for PDF export */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  header,
+  footer,
+  button,
+  .no-print,
+  .no-print-form {
+    display: none !important;
+  }
+
+  main {
+    max-width: 100%;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Print title at the very top */
+  .print-title {
+    display: block !important;
+    position: relative;
+    top: 0;
+    margin: 0 !important;
+    padding: 20px 0 20px 0 !important;
+    page-break-after: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-title h1 {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #results-summary {
+    page-break-inside: avoid;
+  }
+
+  .bg-gray-50,
+  .bg-white {
+    background: white !important;
+  }
+
+  .border,
+  .border-gray-200,
+  .border-gray-300 {
+    border: 1px solid #000 !important;
+  }
+
+  .shadow-md,
+  .shadow-sm {
+    box-shadow: none !important;
+  }
+}
+
