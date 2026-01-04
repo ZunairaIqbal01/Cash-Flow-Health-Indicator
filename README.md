@@ -65,14 +65,14 @@ Before you begin, ensure you have the following installed on your system:
 If you have the project files, navigate to the project directory:
 
 ```bash
-cd /path/to/Cash Flow Health Indicator
+cd /path/to/Cash-Flow-Health-Indicator
 ```
 
 If you need to clone from a repository:
 
 ```bash
 git clone 
-cd Cash Flow Health Indicator
+cd Cash-Flow-Health-Indicator
 ```
 
 ### Step 2: Install Dependencies
